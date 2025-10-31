@@ -1,0 +1,6 @@
+services:
+  demo11-app:
+    image: eclipse-temurin:25-jdk
+    volumes:
+      - ./target/app.jar:/app.jar
+    command: ["java", "-jar", "/app.jar"]
